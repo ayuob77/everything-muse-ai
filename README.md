@@ -1,8 +1,8 @@
 # Everything Muse AI
 
-**Turn your Muse AI agent into a specialist team — 38 agents, 49 skills, 20 commands, hooks, and rules. Invoke one specialist on need, never the whole library at once.**
+**Turn your Muse AI agent into a specialist team — 110 agents, 378 skills, 20 commands, hooks, and rules. Invoke one specialist on need, never the whole library at once.**
 
-Inspired by [Everything Claude Code (ECC)](https://github.com/affaan-m/ECC) by Affaan Mustafa — full credit for the original idea and structure. This is an original, Muse-native adaptation: content written from real production work (apps, sites, video channels, outreach, stores), hooks rebuilt for Muse's polling-watcher model, and rules learned from running a one-person business with an agent.
+Inspired by [Everything Claude Code (ECC)](https://github.com/affaan-m/ECC) by Affaan Mustafa — full credit for the original idea and structure. This is a Muse-native adaptation: all 72 ECC agents and 329 ECC skills adapted for Muse AI (full attribution in [NOTICE.md](NOTICE.md), MIT license preserved), merged with 38 original agents and 49 original skills written from real production work, hooks rebuilt for Muse's polling-watcher model, and rules learned from running a one-person business with an agent. Full catalog: [INDEX.md](INDEX.md).
 
 ## Why
 A single generalist agent forgets decisions, repeats corrected mistakes, and loads everything at once. This library fixes that:
@@ -13,8 +13,8 @@ A single generalist agent forgets decisions, repeats corrected mistakes, and loa
 - **Local state only.** Hooks never send data externally; no secrets in state files.
 
 ## What's inside
-- `agents/` — 38 specialist briefs (planning, engineering, security, quality, content, video, marketing, business, automation)
-- `skills/` — 49 practical skills, each a single `SKILL.md`
+- `agents/` — 110 specialist briefs (72 adapted from ECC + 38 original Muse AI agents; overlaps renamed `muse-*`)
+- `skills/` — 378 practical skills (329 adapted from ECC + 49 original Muse AI skills), each with a `SKILL.md`
 - `commands/` — 20 workflow entry points
 - `hooks/` — decision-watch, agent-review-watch, pre/post checks, learnings, local state templates
 - `rules/` — the non-negotiables
