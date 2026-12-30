@@ -1,0 +1,4 @@
+hooks/state/*.local.md
+.env
+*.key
+*.pem
